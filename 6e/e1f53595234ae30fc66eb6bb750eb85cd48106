@@ -1,0 +1,21 @@
+burr/core/application.py
+  s_eaee807f29bc02::t_29a022b20e243e 983,1139
+docs/concepts/state-machine.rst
+  s_eaee807f29bc02::t_ed2885ff2fb7a8 63-64,68-70,72,76-78,88-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6ee1f53595234ae30fc66eb6bb750eb85cd48106",
+  "prompts": {},
+  "sessions": {
+    "s_eaee807f29bc02": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ad2b-f72f-7a82-a162-13c895008e57",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "growth-ux <237253615+growth-ux@users.noreply.github.com>"
+    }
+  }
+}
